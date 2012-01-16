@@ -1,0 +1,47 @@
+#summary A list of currently working sites
+
+= Notes =
+Some sites handle certain videos differently and the plugin may still work for certain videos, see [BrokenSites].
+Some sites frequently remove videos, so newer videos may still work.
+
+= List of Currently Working Sites=
+  * [http://www.5min.com/ 5min]
+  * [http://www.amazon.com/ Amazon]
+  * [http://www.arte.tv/ arte.tv]
+  * [http://www.bing.com/ Bing]
+  * [http://www.cbsnews.com/ CBS News]
+  * [http://cnettv.cnet.com/ CNET TV]
+  * [http://www.evisor.com/ Evisor]
+  * [http://www.filmschoolrejects.com/ Filmschoolrejects]
+  * [http://www.flickr.com/ Flickr]
+  * [http://www.gawker.com/ Gawker]
+  * [http://www.ima.com/ IMA]
+  * [http://www.joemonster.com/ Joemonster]
+  * [http://www.kidswb.com/ KidsWB (Warner Brothers)]
+  * [http://www.megavideo.com/ Megavideo]
+  * [http://www.metacafe.com/ Metacafe ]
+  * [http://www.movietv.us.com/ Movietv.us]
+  * [http://www.msnbc.com/ msnbc]
+  * [http://www.myvideo.com/ Myvideo]
+  * [http://www.nick.com/ Nick]
+  * [http://www.pbs.com/ PBS]
+  * [http://www.redtube.com/ Redtube]
+  * [http://www.sapo.pt/ Sapo.pt]
+  * [http://www.sevenload.com/ Sevenload]
+  * [http://www.stupidvideos.com/ Stupidvideos]
+  * [http://www.svtplay.com/ SVTPlay]
+  * [http://www.tbs.com/ TBS]
+  * [http://www.techcast.com/ Techcast]
+  * [http://tou.tv/ Tou.tv]
+  * [http://www.traileraddict.com/ Traileraddict]
+  * [http://www.tv3play.com/ Tv3play (Tv6play,Tv8play)]
+  * [http://www.Tv4play.com/ Tv4play]
+  * [http://www.tv.com.com/ Tv.com (CBS)]
+  * [http://www.videobb.com/ Videobb]
+  * [http://www.videojug.com/ Videojug]
+  * [http://www.videolectures.com/ Videolectures]
+  * [http://www.xhamster.com/ Xhamster]
+  * [http://www.youtube.com/ YouTube]
+
+==Sites supported by plugins==
+  * [http://gitorious.org/get-flash-videos-plugins/pages/Hulu Hulu].

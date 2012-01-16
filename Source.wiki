@@ -1,0 +1,16 @@
+﻿#summary How to get and use the source code
+#labels Phase-Implementation
+
+`get-flash-videos` is developed in git, on
+[http://github.com/monsieurvideo/get-flash-videos GitHub].
+
+You may check out a copy of the source using:
+{{{
+   git clone git://github.com/monsieurvideo/get-flash-videos.git
+}}}
+
+Alternatively you can fork the project on
+[http://github.com/monsieurvideo/get-flash-videos GitHub] in order to
+contribute patches that way.
+
+Read [Developing] for details on how to add support for sites.
