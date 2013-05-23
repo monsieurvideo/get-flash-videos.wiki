@@ -82,21 +82,33 @@ We haven't tested rtmpdump on win32.
 
 == OSX ==
 
+Install Homebrew
+http://mxcl.github.io/homebrew/
+
 Run the following commands in a terminal, this installs it in your home directory.
 
-{{{
- curl -o get_flash_videos http://get-flash-videos.googlecode.com/files/combined-get_flash_videos-1.24
- chmod a+x get_flash_videos
-}}}
+```shell
+# Install  
+brew install rtmpdump
+
+# Install perl dependencies
+sudo perl -MCPAN -e 'install YAML::Base'
+sudo perl -MCPAN -e 'install Crypt::Rijndael'
+sudo perl -MCPAN -e 'install WWW::Mechanize'
+sudo perl -MCPAN -e 'install XML::Simple'
+sudo perl -MCPAN -e 'install Crypt::Blowfish_PP'
+
+# Download get_flash_videos
+curl -o get_flash_videos http://get-flash-videos.googlecode.com/files/combined-get_flash_videos-1.24
+chmod a+x get_flash_videos
+```
 
 Then, to download something:
-{{{
+```
  ./get_flash_videos url..
-}}}
+```
 
 See UsageExamples for more.
-
-Note you may also need to install the Perl modules XML::Simple and Data::AMF for support for some sites.
 
 = rtmpdump =
 
