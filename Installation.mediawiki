@@ -92,7 +92,7 @@ Run the following commands in a terminal, this installs it in your home director
 brew install git rtmpdump
 
 # Install perl dependencies
-sudo perl -MCPAN -e 'install YAML::Base'
+sudo perl -MCPAN -e 'install YAML::Perl::Base'
 sudo perl -MCPAN -e 'install Crypt::Rijndael'
 sudo perl -MCPAN -e 'install WWW::Mechanize'
 sudo perl -MCPAN -e 'install XML::Simple'
