@@ -224,7 +224,7 @@ of the sites may not work correctly. First check that you are using the latest
 version.
 
 If you wish to see open bugs or report a bug visit
-L<http://code.google.com/p/get-flash-videos/issues/list>.
+L<https://github.com/monsieurvideo/get-flash-videos/issues>.
 
 =head1 HACKING
 
