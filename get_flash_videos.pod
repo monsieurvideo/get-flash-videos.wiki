@@ -230,9 +230,7 @@ L<https://github.com/monsieurvideo/get-flash-videos/issues>.
 
 If you'd like to change or improve B<get-flash-videos> (for example adding
 support for another site), please see the project wiki where there's an
-overview to help you get started, and a detailed tutorial on adding support
-for a new site:
-L<http://code.google.com/p/get-flash-videos/w/list>.
+overview to help you get started, and a detailed L<tutorial on adding support for a new site|https://github.com/monsieurvideo/get-flash-videos/wiki/AddingSite>.
 
 =head1 COPYRIGHT
 
