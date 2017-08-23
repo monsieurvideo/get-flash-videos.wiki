@@ -1,11 +1,11 @@
 ﻿#summary Latest version summary, for the update feature.
 
-Please note this page is designed for use with the _--update_ feature.
+Please note this page was designed for use with the _--update_ feature.
 If you're a human please download from
-[http://code.google.com/p/get-flash-videos/downloads/list the download tab].
+[https://github.com/monsieurvideo/get-flash-videos/releases].
 
 The latest is version: 1.25.94
 
-This can be obtained from: http://get-flash-videos.googlecode.com/files/
+This can be obtained from: https://github.com/monsieurvideo/get-flash-videos/releases
 
 info: http://github.com/monsieurvideo/get-flash-videos/raw/master/debian/changelog
