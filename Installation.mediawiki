@@ -6,6 +6,8 @@
 Basic requirements:
   * perl >= 5.8.0
   * WWW::Mechanize (but not for the combined version, see OSX below).
+  * Module::Find
+  * Term::ProgressBar
 
 Optional requirements (for support for certain sites):
   * rtmpdump (see section below)
@@ -13,6 +15,7 @@ Optional requirements (for support for certain sites):
   * Data::AMF
   * Compress::Zlib
   * Crypt::Rijndael
+  * ffmpeg or avconv
 
 = Various operating systems =
 
