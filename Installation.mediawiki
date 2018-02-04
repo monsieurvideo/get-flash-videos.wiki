@@ -23,17 +23,17 @@ Optional requirements (for support for certain sites):
 
 Run the following commands in a terminal, this installs it system-wide.
 
-{{{
+```
  sudo apt-get install libwww-mechanize-perl libxml-simple-perl
  wget http://get-flash-videos.googlecode.com/files/get-flash-videos_1.24-1_all.deb
  sudo dpkg -i get-flash-videos_1.24-1_all.deb
-}}}
+```
 
 Then, to download something:
 
-{{{
+```
  get_flash_videos url..
-}}}
+```
 
 See UsageExamples for more.
 
@@ -41,9 +41,9 @@ See UsageExamples for more.
 
 This installs all the dependencies:
 
-{{{
+```
 yum install -y perl-libxml-perl perl-WWW-Mechanize perl-Compress-Raw-Zlib perl-Crypt-Rijndael
-}}}
+```
 
 You can then simply run the downloaded script.
 
@@ -55,15 +55,15 @@ Install the Perl modules WWW::Mechanize (required) and XML::Simple (required for
 
 Then run the following commands in a terminal, this installs get-flash-videos system-wide.
 
-{{{
+```
  sudo wget http://get-flash-videos.googlecode.com/files/get_flash_videos-1.24 -O /usr/local/bin/get_flash_videos
  sudo chmod a+x /usr/local/bin/get_flash_videos
-}}}
+```
 
 Then, to download something:
-{{{
+```
  get_flash_videos url..
-}}}
+```
 
 See UsageExamples for more.
 
