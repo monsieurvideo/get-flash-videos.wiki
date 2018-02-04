@@ -76,10 +76,11 @@ Install the Perl modules WWW::Mechanize (required) and XML::Simple (required for
 Save get-flash-videos somewhere on your hard disk, for example c:\flash.
 
 Then, to download something:
-{{{
+
+```
  Start -> Run -> cmd
  perl c:/flash/get_flash_videos url
-}}}
+```
 
 We haven't tested rtmpdump on win32. 
 
