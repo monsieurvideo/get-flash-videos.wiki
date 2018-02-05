@@ -71,7 +71,7 @@ See UsageExamples for more.
 
 Install [http://www.activestate.com/activeperl/ ActivePerl], making sure you tell the installer to add perl's bin directory to your PATH.
 
-Install the Perl modules WWW::Mechanize (required) and XML::Simple (required for some sites). You can install these using ActivePerl's PPM tool.
+Install the Perl modules WWW::Mechanize (required) Term::ProgressBar Module::Find and XML::Simple (required for some sites). You can install these using ActivePerl's PPM tool.
 
 Save get-flash-videos somewhere on your hard disk, for example c:\flash.
 
@@ -82,7 +82,12 @@ Then, to download something:
  perl c:/flash/get_flash_videos url
 ```
 
-We haven't tested rtmpdump on win32. 
+If Data:AMF is required this isn't available using ppm using cpan instead, fails due to tests but can be installed using - only do this if site requires Data::AMF
+
+```
+cpan
+notest install Data::AMF
+```
 
 == OSX ==
 
@@ -125,3 +130,7 @@ somewhere on your PATH (e.g. /usr/local/bin). If you have problems compiling, ma
 = Using get_flash_videos =
 
 See the [http://get-flash-videos.googlecode.com/svn/misc/get_flash_videos manpage] for details on how to use get_flash_videos.
+
+= ffmpeg / avconv =
+
+For HLS downloads, audio correction, either ffmpeg or avconv can be used replacing the .ts by a corrected .mp4 file.
