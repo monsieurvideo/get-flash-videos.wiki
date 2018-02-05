@@ -127,10 +127,10 @@ See UsageExamples for more.
 get_flash_videos can download videos from servers over RTMP, this needs rtmpdump. You can get a copy of rtmpdump from http://rtmpdump.mplayerhq.hu. If you compile it or use an unpackaged version you should chmod it as executable and copy this to
 somewhere on your PATH (e.g. /usr/local/bin). If you have problems compiling, make sure you have libssl-dev installed.
 
-= Using get_flash_videos =
-
-See the [http://get-flash-videos.googlecode.com/svn/misc/get_flash_videos manpage] for details on how to use get_flash_videos.
-
 = ffmpeg / avconv =
 
 For HLS downloads, audio correction, either ffmpeg or avconv can be used replacing the .ts by a corrected .mp4 file.
+
+= Using get_flash_videos =
+
+See the [http://get-flash-videos.googlecode.com/svn/misc/get_flash_videos manpage] for details on how to use get_flash_videos.
