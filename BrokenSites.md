@@ -57,6 +57,7 @@ There is a script in the get-flash-videos source called t/url.t. It runs get-fla
   * [Ted](Ted.md)
   * [Thirteen](Thirteen.md)
   * [Today](Today.md)'s big thing
+  * Tou.tv
   * [Tudou](Tudou.md)
   * [Tv3play](Tv3play.md) (Tv6play,Tv8play)
   * [TVA](TVA.md)
