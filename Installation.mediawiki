@@ -16,6 +16,8 @@ Optional requirements (for support for certain sites):
   * Compress::Zlib
   * Crypt::Rijndael
   * ffmpeg or avconv
+  * LWP::Protocol::https
+  * LWP::Protocol::socks
 
 = Various operating systems =
 
