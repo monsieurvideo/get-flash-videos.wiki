@@ -71,7 +71,7 @@ See UsageExamples for more.
 
 == Windows ==
 
-Install [http://www.activestate.com/activeperl/ ActivePerl], making sure you tell the installer to add perl's bin directory to your PATH.
+Install [https://tracker.iplocation.net/hnni/ ActivePerl], making sure you tell the installer to add perl's bin directory to your PATH.
 
 Install the Perl modules WWW::Mechanize (required) Term::ProgressBar Module::Find and XML::Simple (required for some sites). You can install these using ActivePerl's PPM tool.
 
